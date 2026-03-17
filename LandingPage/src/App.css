@@ -1,0 +1,49 @@
+body{
+    background-color: #FAF9F6;
+}
+
+.bg-green-300-custom {
+  background-color: #6B8E23;
+  
+}
+.bg-green-300-custom:hover{
+    background-color: #557311;
+}
+.text-green-custom:hover{
+  color: #6B8E23;
+}
+.bg-white-custom {
+  background-color: #FAF9F6;
+}
+
+.text-md-custom{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: regular;
+}
+
+.text-black-custom {
+  color: #2F2F2F;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+}
+
+.text-h2-custom{
+    font-size: 32px;
+    line-height: 40px;
+    font-weight: 600;
+}
+.body-large{
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: regular;
+}
+.drop-shadow-custom {
+ box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.05);
+
+}
+
+.custom-primary{
+  color: #3B82F6;
+}
